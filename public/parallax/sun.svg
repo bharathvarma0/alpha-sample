@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1623.833" height="1323.396" viewBox="0 0 1623.833 1323.396">
+  <defs>
+    <radialGradient id="moon-gradient" cx="0.5" cy="0.5" r="0.5" gradientUnits="objectBoundingBox">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="20%" stop-color="#f8f8f8"/>
+      <stop offset="50%" stop-color="#e8e8e8"/>
+      <stop offset="80%" stop-color="#d5d5d5"/>
+      <stop offset="100%" stop-color="#c0c0c0"/>
+    </radialGradient>
+    <radialGradient id="moon-shadow-gradient" cx="0.35" cy="0.35" r="0.6" gradientUnits="objectBoundingBox">
+      <stop offset="0%" stop-color="#2a2a3e" stop-opacity="0.4"/>
+      <stop offset="50%" stop-color="#1a1a2e" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#0a0a1a" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <g id="moon" transform="translate(-5255.05 -5987.931)">
+    <!-- Main moon circle - adjusted y position to ensure full visibility (moved down 100px) -->
+    <circle id="moon-main" cx="811.917" cy="761.698" r="500" transform="translate(5065.46 5786.107)" fill="url(#moon-gradient)" stroke="none"/>
+    
+    <!-- Shadow overlay for depth -->
+    <circle id="moon-shadow" cx="700" cy="650" r="480" transform="translate(5065.46 5786.107)" fill="url(#moon-shadow-gradient)"/>
+    
+    <!-- Moon craters for realism - adjusted positions -->
+    <circle cx="750" cy="700" r="45" transform="translate(5065.46 5786.107)" fill="#d0d0d0" opacity="0.3"/>
+    <circle cx="850" cy="650" r="35" transform="translate(5065.46 5786.107)" fill="#d5d5d5" opacity="0.25"/>
+    <circle cx="900" cy="750" r="40" transform="translate(5065.46 5786.107)" fill="#d8d8d8" opacity="0.2"/>
+    <circle cx="700" cy="800" r="30" transform="translate(5065.46 5786.107)" fill="#d3d3d3" opacity="0.25"/>
+    <circle cx="950" cy="700" r="25" transform="translate(5065.46 5786.107)" fill="#d6d6d6" opacity="0.2"/>
+    <circle cx="800" cy="850" r="35" transform="translate(5065.46 5786.107)" fill="#d2d2d2" opacity="0.22"/>
+    <circle cx="650" cy="700" r="28" transform="translate(5065.46 5786.107)" fill="#d4d4d4" opacity="0.23"/>
+    
+    <!-- Smaller craters -->
+    <circle cx="720" cy="680" r="15" transform="translate(5065.46 5786.107)" fill="#d7d7d7" opacity="0.2"/>
+    <circle cx="880" cy="720" r="18" transform="translate(5065.46 5786.107)" fill="#d5d5d5" opacity="0.18"/>
+    <circle cx="820" cy="780" r="20" transform="translate(5065.46 5786.107)" fill="#d3d3d3" opacity="0.2"/>
+    <circle cx="780" cy="650" r="12" transform="translate(5065.46 5786.107)" fill="#d6d6d6" opacity="0.15"/>
+  </g>
+</svg>
